@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="A personal portfolio for a BSIT student preparing for OJT.">
+  <title>Kenmar | BSIT Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-icon">K.</span><span data-name>Kenmar</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span class="gradient-text" data-name>Kenmar</span></h1>
+        <p class="hero-title">BSIT Student <span>|</span> Aspiring IT Professional</p>
+        <p class="hero-description">I am an Information Technology student eager to learn new things, gain experience, and develop my skills.</p>
+        <a class="button button-primary" href="#projects">View My Projects <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="profile-wrap">
+        <div class="profile-frame">
+          <div class="profile-placeholder" id="profile-placeholder">
+            <span class="profile-initials">K</span>
+            <span class="profile-hint">Add your picture</span>
+          </div>
+          <img class="profile-image" id="profile-image" alt="Profile photo" hidden>
+        </div>
+        <label class="button button-white upload-label">＋ Choose profile picture<input id="profile-upload" type="file" accept="image/*" hidden></label>
+      </div>
+      <div class="hero-decoration decoration-one" aria-hidden="true"></div>
+      <div class="hero-decoration decoration-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Getting ready to grow.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I am a Bachelor of Science in Information Technology student who is passionate about computers and technology. I enjoy learning new things, improving my computer skills, and exploring different technologies. I am eager to gain knowledge, develop my abilities, and grow professionally.</p>
+          <div class="education-card">
+            <div><strong>My education</strong><br>Bachelor of Science in Information Technology<br>University of Mindanao – Digos College</div>
+          </div>
+          <div class="about-skills" id="skills">
+            <div class="section-heading">
+              <div><p class="eyebrow">WHAT I'M LEARNING</p><h2>My skills<span class="accent">.</span></h2></div>
+              <p class="section-note">I'm always learning and improving.</p>
+            </div>
+            <div class="skills-grid">
+              <div class="skill-card"><span class="skill-icon purple">5</span><span>HTML</span></div>
+              <div class="skill-card"><span class="skill-icon pink">#</span><span>CSS</span></div>
+              <div class="skill-card"><span class="skill-icon blue">JS</span><span>JavaScript</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">MY WORK</p><h2>My projects<span class="accent">.</span></h2></div>
+          <p class="section-note">Edit project titles and descriptions in <code>script.js</code>. Each project has its own photo gallery.</p>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Thanks for stopping by!</h2></div>
+        <div class="contact-links">
+          <a class="contact-link" id="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kenmarcopag00%40gmail.com" target="_blank" rel="noreferrer"><span class="contact-icon">✉</span><span><small>EMAIL</small><span id="email-text">kenmarcopag00@gmail.com</span></span><span class="link-arrow">↗</span></a>
+          <a class="contact-link" id="facebook-link" href="https://www.facebook.com/Ken.0061" target="_blank" rel="noreferrer"><span class="contact-icon">f</span><span><small>FACEBOOK</small>Facebook profile</span><span class="link-arrow">↗</span></a>
+          <a class="contact-link" id="instagram-link" href="https://www.instagram.com/kennnai.x/?hl=en" target="_blank" rel="noreferrer"><span class="contact-icon">◎</span><span><small>INSTAGRAM</small>Instagram profile</span><span class="link-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year"></span> <span data-name>Kenmar</span></span><a href="#home">Back to top ↑</a></div></footer>
+
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="gallery-title">
+    <button class="modal-backdrop" type="button" aria-label="Close project details" data-close-modal></button>
+    <div class="modal-card project-details">
+      <button class="modal-close" type="button" aria-label="Close project details" data-close-modal>×</button>
+      <div class="project-detail-intro">
+        <p class="eyebrow">PROJECT DETAILS</p>
+        <h2 id="gallery-title"></h2>
+        <p id="gallery-description"></p>
+      </div>
+      <div class="project-gallery-section">
+        <div class="gallery-heading"><h3>Project gallery</h3><span id="gallery-count">0 files</span></div>
+        <label class="button button-white gallery-upload">＋ Add photos or PDFs<input id="project-gallery-upload" type="file" accept="image/*,application/pdf,.pdf" multiple hidden></label>
+        <div class="project-gallery" id="project-gallery"></div>
+        <p class="gallery-empty" id="gallery-empty">No files yet.</p>
+        <p class="gallery-status" id="gallery-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="image-viewer" id="image-viewer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Full-size image viewer">
+    <button class="viewer-backdrop" type="button" aria-label="Close image viewer" data-close-viewer></button>
+    <button class="viewer-close" type="button" aria-label="Close image viewer" data-close-viewer>×</button>
+    <button class="viewer-previous" type="button" aria-label="Previous project picture">‹</button>
+    <img id="viewer-image" alt="Certificate full-size view">
+    <iframe id="viewer-pdf" title="PDF preview" hidden></iframe>
+    <button class="viewer-next" type="button" aria-label="Next project picture">›</button>
+    <p id="viewer-title"></p>
+    <span class="viewer-count" id="viewer-count"></span>
+  </div>
+</body>
+</html>
